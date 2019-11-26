@@ -1,4 +1,4 @@
-Welcome to the simplus_vrep wiki!
+# Welcome to the SimPlus wiki!
 
 The tutorial for getting started is here.
 If you didn't read the [Installation instruction](https://github.com/Robocup-simplus/simplus_vrep/blob/master/INSTALL.md) please read it first and then continue from here.
@@ -7,11 +7,20 @@ If you didn't read the [Installation instruction](https://github.com/Robocup-sim
 After Installation finished you can run and test the simulator.
 Code and GUI applications have been explained by the detail in the below links.
 
-# GUI
+
+
+## GUI
 [Game Manager](Game-Manager)
+
 [Robot Client](Robot-Client)
+
 [VRep](VREP)
 
-# Code API
+ 
+
+## Code API
 [Python Client API](Python Client API)
+
 [Scratch Client API](Scratch Client API)
+
+ 
