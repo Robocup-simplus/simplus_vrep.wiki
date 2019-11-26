@@ -19,8 +19,8 @@ Code and GUI applications have been explained by the detail in the below links.
  
 
 ## Code API
-[Python Client API](Python Client API)
+[Python Client API](Python-API)
 
-[Scratch Client API](Scratch Client API)
+[Scratch Client API](Scratch-API)
 
  
