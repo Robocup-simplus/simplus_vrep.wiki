@@ -28,7 +28,7 @@ message TeamInfo {
 }
 ```
 
-```
+```proto
 message Observations {
   ServerInfo server = 1; # Server Info
   repeated Observation robots = 2; # List of Robots Observations
@@ -36,7 +36,7 @@ message Observations {
 ```
 
 
-```
+```proto
 message Observation {
   Image camera = 1; # Camera Image
   repeated Pixel colors = 2; # Output of color sensor
@@ -46,7 +46,7 @@ message Observation {
 ```
 
 
-```
+```proto
 message Proximity {
   bool detected   = 1; # Is wall detected or not?
   double distance = 2; # Distance to the wall
@@ -54,7 +54,7 @@ message Proximity {
 ```
 
 
-```
+```proto
 message Position {
   double x = 1; 
   double y = 2;
@@ -67,7 +67,7 @@ message Position {
 ```
 
 
-```
+```proto
 message Commands {
   repeated Command commands = 1; # List of Commands from Client to Server
 }
@@ -85,14 +85,14 @@ message Command {
 ```
 
 
-```
+```proto
 message Ending {
   ServerInfo server = 1; # Final Server Information
 }
 ```
 
 
-```
+```proto
 message Result {
   Image map = 1; # Generated Map by robots
   string message = 2; # Generated Message
@@ -100,7 +100,7 @@ message Result {
 ```
 
 
-```
+```proto
 message Action {
   double x = 1;    # X of Applied Possition 
   double y = 2;    # Y of Applied Possition 
@@ -110,7 +110,7 @@ message Action {
 ```
 
 
-```
+```proto
 message CheckPoint {
   string color = 1; # Color of the check point
   int32 point  = 2; # Score of the check point
@@ -118,7 +118,7 @@ message CheckPoint {
 ```
 
 
-```
+```proto
 message Pixel {
   int32 r = 1;
   int32 g = 2;
@@ -127,7 +127,7 @@ message Pixel {
 ```
 
 
-```
+```proto
 message Image {
   int32 w = 1;
   int32 h = 2;
