@@ -6,3 +6,12 @@ If you didn't read the [Installation instruction](https://github.com/Robocup-sim
 
 After Installation finished you can run and test the simulator.
 Code and GUI applications have been explained by the detail in the below links.
+
+# GUI
+[Game Manager](Game-Manager)
+[Robot Client](Robot-Client)
+[VRep](VREP)
+
+# Code API
+[Python Client API](Python Client API)
+[Scratch Client API](Scratch Client API)
