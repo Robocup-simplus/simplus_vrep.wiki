@@ -2,13 +2,14 @@ The Python API consists of the following files that each will be explained here.
 ```
 client
      |
-     |- player.py (The Main player file that you should fill)                     ** You Should Change This **
-     |- sample.py (The Sample player file that filled for you)                    ** Don't Change **
-     |- client.py (The main python application that should run)                   ** Don't Change **
-     |- simplus.proto (Protobuf Message shows what you receive and what you send) ** Don't Change **
-     |- simplus_pb2.py (Auto-generated file from the protobuf library)            ** Don't Change **
-     |- simplus_pb2_grpc.py (Auto-generated file from the grpc library)           ** Don't Change **
-     |_ requirements.txt (list of requirements for python client application)     ** Don't Change **
+     |- player.py (The Main player file that you should fill)     ** You Should Change This **
+     |- simplus.proto (Protobuf Message)                          ** Don't Change **
+     |- requirements.txt (list of requirements )                  ** Don't Change **
+     |- sample.py (The Sample player file that filled for you)    ** Don't Change **
+     |- client.py (The main python application that should run)   ** Don't Change **
+     |- simplus_pb2.py (Auto-generated file from the protobuf)    ** Don't Change **
+     |_ simplus_pb2_grpc.py (Auto-generated file from the grpc)   ** Don't Change **
+
 ```
 Please first look at [messages](Messages).
 ## Player:
