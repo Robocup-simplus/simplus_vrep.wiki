@@ -2,7 +2,7 @@ The Python API consists of the following files that each will be explained here.
 ```
 client
 |
-|- player.py (The Main player file that you should fill)     ** You Should Change This **
+|- player.py (The Main player file that you should fill)     ** Change This **
 |- simplus.proto (Protobuf Message)                          ** Don't Change **
 |- requirements.txt (list of requirements )                  ** Don't Change **
 |- sample.py (The Sample player file that filled for you)    ** Don't Change **
