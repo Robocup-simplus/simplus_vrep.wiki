@@ -12,7 +12,7 @@ Code and GUI applications have been explained by the detail in the below links.
 ## GUI
 [Game Manager](Game-Manager)
 
-[Robot Client](Robot-Client)
+[Robot GUI](Robot-GUI)
 
 [VRep](VREP)
 
