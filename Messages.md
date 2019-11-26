@@ -28,23 +28,33 @@ message TeamInfo {
 }
 ```
 
+```
 message Observations {
   ServerInfo server = 1; # Server Info
   repeated Observation robots = 2; # List of Robots Observations
 }
+```
 
+
+```
 message Observation {
   Image camera = 1; # Camera Image
   repeated Pixel colors = 2; # Output of color sensor
   repeated Proximity distances = 3; # Output of proximity sensors
   Position pos = 4; # Absolute Position of Robot in the world
 }
+```
 
+
+```
 message Proximity {
   bool detected   = 1; # Is wall detected or not?
   double distance = 2; # Distance to the wall
 }
+```
 
+
+```
 message Position {
   double x = 1; 
   double y = 2;
@@ -54,11 +64,17 @@ message Position {
   double yaw   = 6;
   bool gps_enabled = 7;
 }
+```
 
+
+```
 message Commands {
   repeated Command commands = 1; # List of Commands from Client to Server
 }
+```
 
+
+```
 message Command {
   int32  id       = 1;   # ID of Robot
   double linear   = 2;   # Speed in Linear Direction
@@ -66,36 +82,56 @@ message Command {
   string  LED      = 4;  # Color of LED
   repeated Action actions = 5; # List of applied actions
 }
+```
 
+
+```
 message Ending {
   ServerInfo server = 1; # Final Server Information
 }
+```
 
+
+```
 message Result {
   Image map = 1; # Generated Map by robots
   string message = 2; # Generated Message
 }
+```
 
+
+```
 message Action {
   double x = 1;    # X of Applied Possition 
   double y = 2;    # Y of Applied Possition 
   double z = 3;    # Z of Applied Possition 
   string type = 4; # Type of Action (Decided by Referee in the rules)
 }
+```
 
+
+```
 message CheckPoint {
   string color = 1; # Color of the check point
   int32 point  = 2; # Score of the check point
 }
+```
 
+
+```
 message Pixel {
   int32 r = 1;
   int32 g = 2;
   int32 b = 3;
 }
+```
 
+
+```
 message Image {
   int32 w = 1;
   int32 h = 2;
   bytes raw = 3;
 }
+```
+
