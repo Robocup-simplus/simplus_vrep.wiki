@@ -74,7 +74,7 @@ message Commands {
 ```
 
 
-```
+```proto
 message Command {
   int32  id       = 1;   # ID of Robot
   double linear   = 2;   # Speed in Linear Direction
