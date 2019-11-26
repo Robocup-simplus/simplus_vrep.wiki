@@ -1,5 +1,5 @@
 # Messages
-This document explained each message entitiy
+This document explained each message entity. These messages communicate with all the supported languages by GRPC such as Python, C++, Java (incl. support for Android), Objective-C (for iOS), Ruby, Go, Node.js and C#. In order to show this communication, we create a Python API which will be described in the next section.
 
 ## WorldInfo
 ```proto
