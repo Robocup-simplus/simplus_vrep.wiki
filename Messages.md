@@ -11,6 +11,14 @@ message WorldInfo {
   repeated CheckPoint check_points = 5; # a list of checkpoint and score of each of them
 }
 ```
+
+```proto
+message CheckPoint {
+  string color = 1; # Color of the check point
+  int32 point  = 2; # Score of the check point
+}
+```
+
 ## Server Info
 ```proto
 message ServerInfo {
@@ -28,13 +36,13 @@ message TeamInfo {
 }
 ```
 
+## Observations
 ```proto
 message Observations {
   ServerInfo server = 1; # Server Info
   repeated Observation robots = 2; # List of Robots Observations
 }
 ```
-
 
 ```proto
 message Observation {
@@ -45,6 +53,21 @@ message Observation {
 }
 ```
 
+```proto
+message Image {
+  int32 w = 1;
+  int32 h = 2;
+  bytes raw = 3;
+}
+```
+
+```proto
+message Pixel {
+  int32 r = 1;
+  int32 g = 2;
+  int32 b = 3;
+}
+```
 
 ```proto
 message Proximity {
@@ -66,13 +89,13 @@ message Position {
 }
 ```
 
+## Commands
 
 ```proto
 message Commands {
   repeated Command commands = 1; # List of Commands from Client to Server
 }
 ```
-
 
 ```proto
 message Command {
@@ -84,22 +107,6 @@ message Command {
 }
 ```
 
-
-```proto
-message Ending {
-  ServerInfo server = 1; # Final Server Information
-}
-```
-
-
-```proto
-message Result {
-  Image map = 1; # Generated Map by robots
-  string message = 2; # Generated Message
-}
-```
-
-
 ```proto
 message Action {
   double x = 1;    # X of Applied Possition 
@@ -109,29 +116,22 @@ message Action {
 }
 ```
 
+## Ending
 
 ```proto
-message CheckPoint {
-  string color = 1; # Color of the check point
-  int32 point  = 2; # Score of the check point
+message Ending {
+  ServerInfo server = 1; # Final Server Information
+}
+```
+
+```proto
+message Result {
+  Image map = 1; # Generated Map by robots
+  string message = 2; # Generated Message
 }
 ```
 
 
-```proto
-message Pixel {
-  int32 r = 1;
-  int32 g = 2;
-  int32 b = 3;
-}
-```
 
 
-```proto
-message Image {
-  int32 w = 1;
-  int32 h = 2;
-  bytes raw = 3;
-}
-```
 
