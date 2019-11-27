@@ -42,7 +42,7 @@ def Play(id, server, observation, command):
         observation: IN {camera, position, color[], distance[]}
         command    : OUT {linear, angular, LED, actions[]}
     """
-    # Your will be here
+    # Your code will be here
 ```
 
 3. **End** (Called at the end of the Game)
