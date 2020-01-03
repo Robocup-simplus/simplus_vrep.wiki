@@ -20,7 +20,7 @@ Code and GUI applications have been explained by the detail in the below links.
 
 ## Code API
 [Python Client API](Python-API)
-
+[C/C++ Client API](C-&-CPP---API)
 [Scratch Client API](Scratch-API)
 
  
