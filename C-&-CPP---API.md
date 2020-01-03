@@ -3,8 +3,8 @@ In order to use the C/C++ API, you only need to have a g++ compiler:
 - Mac: Apple's XCode tools package already contains g++.
 - Ubuntu:  Open the terminal and copy-paste the following commands
      ```
-          sudo apt-get update
-          sudo apt-get install g++
+      sudo apt-get update
+      sudo apt-get install g++
      ```
 
 The compilation process can be done using the provided script files which could be found in the [easy_setup](https://github.com/Robocup-simplus/simplus_vrep/tree/master/easy_setup) folder depending on your current OS.
