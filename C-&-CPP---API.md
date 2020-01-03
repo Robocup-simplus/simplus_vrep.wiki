@@ -1,6 +1,6 @@
 In order to use the C/C++ API, you only need to have a g++ compiler
 
-The compilation process can be done using the provided script files which could be found in the "easy_setup" folder depending on your current OS.
+The compilation process can be done using the provided script files which could be found in the [easy_setup](https://github.com/Robocup-simplus/simplus_vrep/tree/master/easy_setup) folder depending on your current OS.
 - [Windows 64](https://github.com/Robocup-simplus/simplus_vrep/blob/master/easy_setup/windows/compile_cpp_64.bat)
 - [Windows 32](https://github.com/Robocup-simplus/simplus_vrep/blob/master/easy_setup/windows/compile_cpp_32.bat)
 - [Mac](https://github.com/Robocup-simplus/simplus_vrep/blob/master/easy_setup/mac/compile_cpp.sh)
