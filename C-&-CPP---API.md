@@ -28,7 +28,7 @@ The C/C++ client can be ran using the provided scripts which could be found in t
 - [Ubuntu 18](https://github.com/Robocup-simplus/simplus_vrep/blob/master/easy_setup/ubuntu_18/run2_client_cpp.sh)
 
 # Usage 
-The C/C++ API consists of the following files that each will be explained here.
+The C/C++ API consists of the following files that each will be explained here. These files are located in the [Client/cpp](https://github.com/Robocup-simplus/simplus_vrep/tree/master/client/cpp) directory.
 ```
 client
 |
@@ -81,8 +81,8 @@ You should fill the **Command values** using pointers and return the **Action Co
     """ THIS FUNCTION WILL BE CALLED FOR EACH ROBOT
        led_color_id:  1---> red  2---> green 3---> blue 4---> off
        colors_1[]:  color sensor 1 value, colors are defined by (r,g,b), colors_1[0]-->r value  colors_1[1]-->g value colors_1[2]-->b value
-       colors_1[]: color sensor 2 value, colors are defined by (r,g,b), colors_2[0]-->r value  colors_2[1]-->g value colors_3[2]-->b value
-       colors_1[]: color sensor 3 value, colors are defined by (r,g,b), colors_3[0]-->r value  colors_2[1]-->g value colors_3[2]-->b value
+       colors_2[]: color sensor 2 value, colors are defined by (r,g,b), colors_2[0]-->r value  colors_2[1]-->g value colors_3[2]-->b value
+       colors_3[]: color sensor 3 value, colors are defined by (r,g,b), colors_3[0]-->r value  colors_2[1]-->g value colors_3[2]-->b value
        wheel_linear: linear velocity 
        wheel_angular: angular velocity
        proximity_distances[]: values of proximity sensor receptively, you can find the order numbers by clicking on each proximity sensor of robot model in model tree,vrep
