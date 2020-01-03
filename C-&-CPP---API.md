@@ -35,7 +35,15 @@ You Received **world info** which will be set in the global variables in the fil
 
 2. **Play** (Called every loop of the simulator)
 
-You Received **robot observation** 
+You Received **robot observation**:
+- Information about each color sensor(the sample player is written for 3 color sensor, each color sensor return 3 values(r,g,b) in terms of an array)
+- Information about whether each proximity sensors has detected an obstacle or not in terms of 1/0. The Current robot model contains 8 proximity sensors which mean the **proximity_detected** array size is 8.
+- Information about the distance of each obstacle to Robot when each proximity sensor senses the obstacle in terms of the float array which each of its elements shows the correspondent value to each proximity sensor and its size is 8.
+- The Robot's Position in (x,y,z) coordinates.
+
+You should fill the **Command values** using pointers and return the **Action Command** :
+- Move:  The Linear and Angular speed of the robot should be set in "wheel_linear" and "wheel_angular".
+- Action: The position of the action should be set whenever an action is detected using "action_x","action_y" and "action_z". In the current player sample, the "find_checkpoint" action is defined and the **play** function should return the [World and Rules](https://github.com/Robocup-simplus/simplus_vrep/blob/master/WORLD.md) whenever an action is detected and the positions are set. Please take a look at "World Information" for more information about the Actions.
 
 ```CPP
  char* play(int colors_1[],int colors_2[],int colors_3[],int proximity_detected[],float proximity_distances[],float pos[],int *led_color_id,float *wheel_linear, float *wheel_angular,float * action_x,float * action_y,float * action_z){
