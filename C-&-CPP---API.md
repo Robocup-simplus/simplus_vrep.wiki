@@ -43,7 +43,7 @@ You Received **robot observation**:
 
 You should fill the **Command values** using pointers and return the **Action Command** :
 - Move:  The Linear and Angular speed of the robot should be set in "wheel_linear" and "wheel_angular".
-- Action: The position of the action should be set whenever an action is detected using "action_x","action_y" and "action_z". In the current player sample, the "find_checkpoint" action is defined and the **play** function should return the [World and Rules](https://github.com/Robocup-simplus/simplus_vrep/blob/master/WORLD.md) whenever an action is detected and the positions are set. Please take a look at "World Information" for more information about the Actions.
+- Action: The position of the action should be set whenever an action is detected using "action_x","action_y" and "action_z". In the current player sample, the "find_checkpoint" action is defined and the **play** function should return the Action's name whenever an action is detected and the positions are set. Please take a look at [World and Rules](https://github.com/Robocup-simplus/simplus_vrep/blob/master/WORLD.md) for more information about the Actions.
 
 ```CPP
  char* play(int colors_1[],int colors_2[],int colors_3[],int proximity_detected[],float proximity_distances[],float pos[],int *led_color_id,float *wheel_linear, float *wheel_angular,float * action_x,float * action_y,float * action_z){
