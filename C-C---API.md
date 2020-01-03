@@ -1,0 +1,71 @@
+The C/C++ API consists of the following files that each will be explained here.
+```
+client
+|
+|- player.py (The Main player file that you should fill if you are using Ubuntu or Mac)     ** Change This **
+|- player_win.py (The Main player file that you should fill if you are using Windows)     ** Change This **
+|- simplus.proto (Protobuf Message)                          ** Don't Change **
+|- requirements.txt (list of requirements )                  ** Don't Change **
+|- sample.py (The Sample player file that filled for you)    ** Don't Change **
+|- client.py (The main python application that should run)   ** Don't Change **
+|- simplus_pb2.py (Auto-generated file from the protobuf)    ** Don't Change **
+|_ simplus_pb2_grpc.py (Auto-generated file from the grpc)   ** Don't Change **
+
+```
+## Player:
+This file consists of three functions:
+1. **Start** (Called at the beginning of the Game)
+
+You Received **world info** which will be set in the global variables in the file and could be used later. This function should return the **team name** at the end of the function.
+**World info** is as follows:
+- The number of teams in the world
+- The number of Robots each team is using
+- The number of the color sensor each robot has
+- The number of proximity sensor each robot has
+
+```cpp
+ char *  start(int _team_size,int _robot_per_team,int _color_sensor_size,int _proximity_sensor_size){
+	team_size=_team_size;
+	robot_per_team=_robot_per_team;
+	color_sensor_size=_color_sensor_size;
+	proximity_sensor_size=_proximity_sensor_size;
+	return "my_team_name";
+}
+```
+
+2. **Play** (Called every loop of the simulator)
+
+You Received **robot observation** 
+
+```CPP
+ char* play(int colors_1[],int colors_2[],int colors_3[],int proximity_detected[],float proximity_distances[],float pos[],int *led_color_id,float *wheel_linear, float *wheel_angular,float * action_x,float * action_y,float * action_z){
+
+    """ THIS FUNCTION WILL BE CALLED FOR EACH ROBOT
+        led_color_id:  1---> red  2---> green 3---> blue 4---> off
+       colors_1[]:  color sensor 1 value, colors are defined by (r,g,b), colors_1[0]-->r value  colors_1[1]-->g value colors_1[2]-->b value
+       colors_1[]: color sensor 2 value, colors are defined by (r,g,b), colors_2[0]-->r value  colors_2[1]-->g value colors_3[2]-->b value
+       colors_1[]: color sensor 3 value, colors are defined by (r,g,b), colors_3[0]-->r value  colors_2[1]-->g value colors_3[2]-->b value
+       wheel_linear: linear velocity 
+       wheel_angular: angular velocity
+       proximity_distances[]: values of proximity sensor receptively, you can find the order numbers by clicking on each proximity sensor of robot model in model tree,vrep
+       proximity_detected[]: the array length is equal to number of proximity sensor receptively and it's value is 0 or 1 for each proximity. 1 shows that the obstacle is detected
+       pos[]: pos[0] --> x  pos[1] --> y   pos[2]--> z
+       action_x: the x position of the detected action
+       action_y: the y position of the detected action
+       action_z: the z position of the detected action
+       return char*: action name if action is detected or empty string
+    """
+    # Your code will be here
+}
+```
+
+3. **End** (Called at the end of the Game)
+
+You Can send any message you want to the server at the end of the game by just return it as a string.
+
+```CPP
+char * end(){
+	return  "The Ending Message";
+}
+```
+
