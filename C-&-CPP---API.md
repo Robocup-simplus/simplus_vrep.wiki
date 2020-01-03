@@ -1,19 +1,28 @@
+# Installation
 In order to use the C/C++ API, you only need to have a g++ compiler:
 - Windows: Download the [Cygwin](https://cygwin.com/setup-x86_64.exe) and watch this [video tutorial]() on how to install it properly.
-- Mac: Apple's XCode tools package already contains g++.
+- mac: Apple's XCode tools package already contains g++.
 - Ubuntu:  Open the terminal and copy-paste the following commands
      ```
       sudo apt-get update
       sudo apt-get install g++
      ```
-
+# compilation
 The compilation process can be done using the provided script files which could be found in the [easy_setup](https://github.com/Robocup-simplus/simplus_vrep/tree/master/easy_setup) folder depending on your current OS.
 - [Windows 64](https://github.com/Robocup-simplus/simplus_vrep/blob/master/easy_setup/windows/compile_cpp_64.bat)
 - [Windows 32](https://github.com/Robocup-simplus/simplus_vrep/blob/master/easy_setup/windows/compile_cpp_32.bat)
-- [Mac](https://github.com/Robocup-simplus/simplus_vrep/blob/master/easy_setup/mac/compile_cpp.sh)
+- [mac](https://github.com/Robocup-simplus/simplus_vrep/blob/master/easy_setup/mac/compile_cpp.sh)
 - [Ubuntu 16](https://github.com/Robocup-simplus/simplus_vrep/blob/master/easy_setup/ubuntu_16/compile_cpp.sh)
 - [Ubuntu 18](https://github.com/Robocup-simplus/simplus_vrep/blob/master/easy_setup/ubuntu_18/compile_cpp.sh)
 
+# Run
+The C/C++ client can be ran using the provided scripts which could be found in the [easy_setup](https://github.com/Robocup-simplus/simplus_vrep/tree/master/easy_setup) folder depending on your current OS. It should be mentioned that you can still use the [Easy setup & Run](https://github.com/Robocup-simplus/simplus_vrep/blob/master/EASY_SETUP.md) tutorial and use the   "run2_client_cpp" name instead of "run2_client".
+- [Windows](https://github.com/Robocup-simplus/simplus_vrep/blob/master/easy_setup/windows/run2_client_cpp.bat)
+- [mac](https://github.com/Robocup-simplus/simplus_vrep/blob/master/easy_setup/mac/run2_client_cpp.sh)
+- [Ubuntu 16](https://github.com/Robocup-simplus/simplus_vrep/blob/master/easy_setup/ubuntu_16/run2_client_cpp.sh)
+- [Ubuntu 18](https://github.com/Robocup-simplus/simplus_vrep/blob/master/easy_setup/ubuntu_18/run2_client_cpp.sh)
+
+# Usage 
 The C/C++ API consists of the following files that each will be explained here.
 ```
 client
