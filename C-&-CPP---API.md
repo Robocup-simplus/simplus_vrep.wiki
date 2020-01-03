@@ -5,7 +5,7 @@
 
 # Installation
 In order to use the C/C++ API, you only need to have a g++ compiler:
-- Windows: Download the [Cygwin](https://cygwin.com/setup-x86_64.exe) and watch this [video tutorial]() on how to install it properly.
+- Windows: Download the [Cygwin](https://cygwin.com/setup-x86_64.exe) and watch this [video tutorial](https://youtu.be/j6M1RkFa8G4) on how to install it properly.
 - mac: Apple's XCode tools package already contains g++.
 - Ubuntu:  Open the terminal and copy-paste the following commands
      ```
