@@ -79,7 +79,7 @@ You should fill the **Command values** using pointers and return the **Action Co
  char* play(int colors_1[],int colors_2[],int colors_3[],int proximity_detected[],float proximity_distances[],float pos[],int *led_color_id,float *wheel_linear, float *wheel_angular,float * action_x,float * action_y,float * action_z){
 
     """ THIS FUNCTION WILL BE CALLED FOR EACH ROBOT
-        led_color_id:  1---> red  2---> green 3---> blue 4---> off
+       led_color_id:  1---> red  2---> green 3---> blue 4---> off
        colors_1[]:  color sensor 1 value, colors are defined by (r,g,b), colors_1[0]-->r value  colors_1[1]-->g value colors_1[2]-->b value
        colors_1[]: color sensor 2 value, colors are defined by (r,g,b), colors_2[0]-->r value  colors_2[1]-->g value colors_3[2]-->b value
        colors_1[]: color sensor 3 value, colors are defined by (r,g,b), colors_3[0]-->r value  colors_2[1]-->g value colors_3[2]-->b value
