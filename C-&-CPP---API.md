@@ -3,6 +3,9 @@
 - [Run](#Run)
 - [Usage](#Usage)
 
+# Overview
+This [video tutorial](https://youtu.be/j6M1RkFa8G4) covers the full process of install and run the server. If you are using **mac** or **Ubuntu** please skip the **Cygwin** installation process and take a look at [Installation](#Installation) section. Also, It should be mention that after running the compilation script in ubuntu or mac, the **player.dll** will be replaced with **player.dylib** in mac and **player.so** in ubuntu.
+
 # Installation
 In order to use the C/C++ API, you only need to have a g++ compiler:
 - Windows: Download the [Cygwin](https://cygwin.com/setup-x86_64.exe) and watch this [video tutorial](https://youtu.be/j6M1RkFa8G4) on how to install it properly.
