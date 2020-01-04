@@ -45,7 +45,7 @@ client
 |_ simplus_pb2_grpc.py (Auto-generated file from the grpc)   ** Don't Change **
 
 ```
-## Player:
+## Player/ Player_win:
 This file consists of three functions:
 1. **Start** (Called at the beginning of the Game)
 
